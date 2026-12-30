@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>アパレル記録代行（仮称） 書類の写真を送るだけ。あとは、こちらでやります。</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="取引先に出す素材や産地の記録を、工場に代わって整えます。工場がすることは、書類の写真を送ることと、内容を確かめることだけです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f0e7;--card:#fcfaf5;--ink:#18202b;--indigo:#1f3354;--deep:#131c2b;--red:#b23a2e;--line:#d3ccbc;--sub:#515966;--soft:#e9e3d5;
+--min:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif;--got:"Zen Kaku Gothic New","Yu Gothic UI","Hiragino Sans",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.9 var(--got);letter-spacing:.03em;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;z-index:5;left:20px;top:0;bottom:0;width:2px;background:repeating-linear-gradient(to bottom,var(--red) 0 10px,transparent 10px 15px)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 52px}
+h1,h2{font-family:var(--min);font-weight:700;letter-spacing:.05em}
+h3{font-weight:700;margin:0}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+.test{margin:0;background:var(--ink);color:#fff;text-align:center;font-size:14px;line-height:1.7;padding:9px 20px 9px 34px}
+.test b{display:inline-block;background:var(--red);padding:0 10px;margin-right:12px;letter-spacing:.1em}
+header{position:sticky;top:0;z-index:4;background:rgba(244,240,231,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.mark{font-family:var(--min);font-weight:700;font-size:18px;letter-spacing:.14em;text-decoration:none}
+.mark small{font:400 12px var(--got);color:var(--sub);margin-left:8px;letter-spacing:.04em}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;text-decoration:none;padding:17px 38px;font:700 18px var(--got);letter-spacing:.1em;border-radius:4px;cursor:pointer;transition:background .2s}
+.btn:hover{background:#96291f}
+.btn.s{padding:9px 22px;font-size:15px}
+.under{font-size:14px;color:var(--sub);margin:12px 0 0}
+
+.hero{padding:76px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px;align-items:center}
+.for{display:inline-block;background:var(--indigo);color:#fff;font-size:14px;font-weight:500;padding:4px 14px;letter-spacing:.1em;margin-bottom:26px}
+h1{font-size:clamp(26px,3.3vw,40px);line-height:1.6;margin:0 0 28px}
+h1 span,h2 span.ph{display:inline-block}
+h1 em{font-style:normal;background:linear-gradient(transparent 68%,rgba(178,58,46,.24) 68%)}
+.lead{font-size:18px;margin-bottom:34px;max-width:27em}
+
+/* 書類の写真が、記録になる */
+.vis{display:grid;grid-template-columns:minmax(0,5fr) 28px minmax(0,7fr);align-items:center;gap:6px}
+.cap{font-size:13px;font-weight:700;letter-spacing:.1em;text-align:center;color:var(--sub);margin-bottom:10px}
+.shot{position:relative;padding:14px;transform:rotate(-3deg)}
+.shot::before,.shot::after{content:"";position:absolute;width:20px;height:20px;border:2px solid var(--ink)}
+.shot::before{left:0;top:0;border-right:0;border-bottom:0}.shot::after{right:0;bottom:0;border-left:0;border-top:0}
+.doc{background:#fffef8;border:1px solid var(--line);padding:14px 10px;font-family:var(--min);font-size:11px;letter-spacing:0;white-space:nowrap;line-height:1.9;box-shadow:0 12px 26px -18px rgba(24,32,43,.5)}
+.doc b{display:block;text-align:center;font-size:14px;margin-bottom:6px}
+.doc span{display:flex;justify-content:space-between;border-bottom:1px dotted #b9b2a1}
+.arrow{font-size:24px;color:var(--red);text-align:center;font-weight:700}
+.tag{position:relative;background:var(--card);border:1px solid var(--line);padding:44px 18px 16px 26px;transform:rotate(2deg);box-shadow:0 18px 38px -22px rgba(24,32,43,.5)}
+.tag::before{content:"";position:absolute;top:16px;left:50%;width:13px;height:13px;margin-left:-6px;border-radius:50%;background:var(--paper);border:1px solid #a59d8b}
+.tag::after{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:repeating-linear-gradient(to bottom,var(--red) 0 7px,transparent 7px 11px)}
+.tag h3{font-family:var(--min);font-size:15.5px;line-height:1.5;letter-spacing:.02em}
+.tag small{font-size:11.5px;color:var(--sub)}
+.tag dl{margin:10px 0 0;font-size:12px;line-height:1.6;letter-spacing:.01em}
+.tag dl div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:8px;border-top:1px solid var(--line);padding:6px 0}
+.tag dt{color:var(--sub)}.tag dd{margin:0}
+.bar{display:block;height:4px;background:var(--soft);margin-top:3px}.bar i{display:block;height:100%;background:var(--indigo)}
+.fake{font-size:12px;color:var(--sub);text-align:center;margin:22px 0 0}
+
+section{padding:92px 0;border-top:1px solid var(--line);scroll-margin-top:66px}
+.kick{font-size:14px;font-weight:700;letter-spacing:.16em;color:var(--red);margin-bottom:8px}
+h2{font-size:clamp(26px,3.2vw,40px);line-height:1.6;margin:0 0 18px}
+.intro{max-width:34em;margin-bottom:44px}
+
+.voices{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.voices li{background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 2px;padding:26px 24px;font-size:18px;font-weight:500;line-height:1.8}
+.answer{margin-top:40px;font-family:var(--min);font-weight:700;font-size:clamp(21px,2.4vw,28px);line-height:1.7}
+.answer span{color:var(--red)}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);padding:30px 26px 28px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--indigo);color:#fff;font:700 22px var(--min);margin-bottom:16px}
+.steps h3{font-size:21px;margin-bottom:8px}
+.steps p{margin:0;font-size:16px;color:var(--sub)}
+.ours{margin-top:22px;background:var(--soft);padding:20px 26px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.ours b{letter-spacing:.08em;white-space:nowrap}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px;align-items:start}
+.check{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.check li{padding:15px 0 15px 40px;border-bottom:1px solid var(--line);position:relative;font-weight:500}
+.check li::before{content:"";position:absolute;left:6px;top:1.25em;width:15px;height:8px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg)}
+.check.no li{color:var(--sub);font-weight:400}
+.check.no li::before{width:14px;height:0;border-left:0;top:1.75em;transform:none;border-color:var(--sub)}
+.relief{background:var(--card);border-left:3px solid var(--red);padding:22px 26px}
+.relief b{display:block;font-size:19px;margin-bottom:4px}
+
+.deep{background:var(--deep);color:#ece7db;border-top:0;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.028) 0 2px,transparent 2px 7px)}
+.deep .kick{color:#e68a7b}.deep .intro{color:#c3c9d3}
+.time{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.time li{border-top:1px solid rgba(236,231,219,.5);padding:24px 26px 0 0;position:relative}
+.time li::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:#ece7db}
+.time li.next::before{background:#e0705f;box-shadow:0 0 0 5px rgba(224,112,95,.22)}
+.time li.open{border-top-style:dashed}
+.time b{display:block;font:700 24px var(--min);line-height:1.5}
+.time strong{display:block;margin:6px 0 4px}
+.time p{margin:0;font-size:15px;color:#b5bcc8}
+.src{font-size:13.5px;color:#b5bcc8;margin-top:38px}
+
+.faq{border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:8px;top:50%;width:9px;height:9px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-20%) rotate(225deg)}
+.faq p{max-width:38em;color:var(--sub);padding:0 0 24px;margin:0}
+
+.apply{background:var(--soft)}
+.apply .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:60px;align-items:start}
+.apply ol{margin:22px 0 0;padding-left:1.4em}
+.apply ol li{padding:3px 0}
+form{background:var(--card);border:1px solid var(--line);padding:36px 34px}
+form label{display:block;font-weight:700;font-size:15px;margin-top:22px}
+form label:first-child{margin-top:0}
+form label span{font-weight:400;color:var(--sub);font-size:13px;margin-left:8px}
+form input{display:block;width:100%;font:17px/1.6 var(--got);color:var(--ink);background:#fff;border:1px solid #8f95a0;border-radius:4px;padding:12px 14px;margin-top:6px}
+form .btn{width:100%;margin-top:30px}
+.sent{margin:18px 0 0;padding:14px 16px;border-left:3px solid var(--red);background:#fff;font-size:15px}
+
+footer{border-top:1px solid var(--line);padding:40px 0 96px;font-size:13px;color:var(--sub)}
+.dock{display:none}
+
+@media(max-width:900px){
+ body{font-size:16.5px}body::before{left:7px}
+ .wrap{padding:0 24px}
+ .mark small{display:none}
+ .hero{padding:44px 0 64px}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+ .hero .btn{width:100%;text-align:center}
+ section{padding:64px 0}
+ .voices,.steps,.time,.two,.apply .wrap{grid-template-columns:minmax(0,1fr)}
+ .time{gap:30px}.two{gap:36px}.apply .wrap{gap:32px}
+ form{padding:28px 20px}
+ .dock{display:block;position:fixed;z-index:6;left:0;right:0;bottom:0;padding:10px 16px;background:rgba(244,240,231,.96);border-top:1px solid var(--line);transition:transform .25s}
+ .dock.hide{transform:translateY(110%)}
+ .dock .btn{display:block;text-align:center;padding:13px}
+}
+@media(max-width:520px){.vis{grid-template-columns:minmax(0,1fr);gap:14px;max-width:280px;margin:0 auto}.arrow{transform:rotate(90deg)}.shot{max-width:200px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dock{transition:none}}
+</style>
+</head>
+<body>
+<p class="test" role="note"><b>テストサイト</b>これは検討用のテストサイトです。実際のサービスはまだ始まっておらず、お申し込みは送信されません。</p>
+
+<header><div class="wrap">
+ <a class="mark" href="#top">記録代行<small>アパレル記録代行（仮称）</small></a>
+ <a class="btn s" href="#apply">申し込む</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+ <div>
+  <span class="for">縫製・生地の工場のみなさまへ</span>
+  <h1><span>書類の<em>写真を送るだけ</em>。</span><br><span>あとは、</span><span>こちらでやります。</span></h1>
+  <p class="lead">取引先に出す、素材や産地の記録。パソコンでの入力も、項目の確認も、工場に代わって私たちが整えます。</p>
+  <a class="btn" href="#apply">まず1品番、申し込む</a>
+  <p class="under">入力は3つだけ。料金は、始める前にご案内します。</p>
+ </div>
+ <div>
+  <div class="vis" aria-label="書類の写真が、製品の記録になる見本">
+   <div><p class="cap">いつもの書類を撮る</p><div class="shot"><div class="doc"><b>混率証明</b><span><i>綿</i><i>98%</i></span><span><i>ポリウレタン</i><i>2%</i></span><span><i>織布</i><i>広島県</i></span></div></div></div>
+   <div class="arrow" aria-hidden="true">→</div>
+   <div><p class="cap">取引先に出せる記録に</p><div class="tag"><h3>ストレッチデニムパンツ</h3><small>品番 SM-2701</small>
+    <dl><div><dt>綿</dt><dd>98%<span class="bar"><i style="width:98%"></i></span></dd></div><div><dt>ポリウレタン</dt><dd>2%<span class="bar"><i style="width:2%"></i></span></dd></div><div><dt>織布</dt><dd>広島県</dd></div><div><dt>縫製</dt><dd>岡山県</dd></div><div><dt>洗い方</dt><dd>30℃まで、弱い洗濯</dd></div></dl></div></div>
+  </div>
+  <p class="fake">見本です。商品と会社は架空のものです。</p>
+ </div>
+</div></div>
+
+<section><div class="wrap">
+ <p class="kick">こんなこと、ありませんか</p>
+ <h2>記録が大事なのは分かる。でも、手が回らない。</h2>
+ <ul class="voices">
+  <li>取引先から「素材や産地の資料を出してほしい」と言われた。</li>
+  <li>パソコンの入力は苦手だし、縫う手を止める時間もない。</li>
+  <li>EUの新しい決まりと聞いたけれど、何をすればいいか分からない。</li>
+ </ul>
+ <p class="answer">その作業、<span>工場がやらなくて大丈夫です。</span></p>
+</div></section>
+
+<section id="steps"><div class="wrap">
+ <p class="kick">やること</p>
+ <h2>工場がすることは、3つだけです。</h2>
+ <p class="intro">新しいソフトを覚える必要はありません。スマホがあれば始められます。</p>
+ <ol class="steps">
+  <li><h3>書類の写真を送る</h3><p>仕様書や混率証明など、いつも使っている書類をスマホで撮って送ります。</p></li>
+  <li><h3>聞かれたことに答える</h3><p>書類に書かれていないことだけ、こちらからお聞きします。「染めたのはどこですか」のような質問です。</p></li>
+  <li><h3>内容を見て、OKを出す</h3><p>整った記録を見て、合っていればOKを出します。工場のOKなしに、外へ出すことはありません。</p></li>
+ </ol>
+ <div class="ours"><b>こちらでやること</b><span>書類の読み取りと入力、数字の食い違いの確認、取引先に出せる形への仕上げ。</span></div>
+</div></section>
+
+<section><div class="wrap two">
+ <div>
+  <p class="kick">用意するもの</p>
+  <h2>手元の書類で、始められます。</h2>
+  <div class="relief"><b>全部そろっていなくて大丈夫です。</b>あるものだけ送ってください。足りない分は、こちらからお聞きします。</div>
+ </div>
+ <ul class="check">
+  <li>縫製仕様書</li>
+  <li>生地の混率証明</li>
+  <li>洗濯表示の控え</li>
+  <li>納品書</li>
+ </ul>
+</div></section>
+
+<section class="deep"><div class="wrap">
+ <p class="kick">なぜ、いまなのか</p>
+ <h2>求められてから集めると、間に合いません。</h2>
+ <p class="intro">EUでは、服の素材や産地をデジタルで示す「デジタル製品パスポート」という決まりの準備が進んでいます。義務を負うのはEUで服を売る会社ですが、そのもとになる情報は、つくった工場に求められます。（2026年12月30日時点）</p>
+ <ol class="time">
+  <li><b>2024年</b><strong>大もとの規則ができた</strong><p>製品パスポートのしくみが、EUの規則で決まりました。</p></li>
+  <li class="next"><b>2027年の終わりごろ</b><strong>服の細かいルールが決まる予定</strong><p>欧州委員会の目安です。変わる可能性があります。</p></li>
+  <li class="open"><b>その後</b><strong>義務が始まる日は、まだ未定</strong><p>ルールが決まってから、原則18か月以上の準備期間があります。</p></li>
+ </ol>
+ <p class="src">出典: <a href="https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en">欧州委員会 Textile apparel</a></p>
+</div></section>
+
+<section><div class="wrap two">
+ <div>
+  <p class="kick">おまかせいただくこと</p>
+  <h2>引き受けること</h2>
+  <ul class="check"><li>書類からの読み取りと入力</li><li>足りない項目の聞き取り</li><li>数字の食い違いの確認</li><li>記録の作成と更新</li></ul>
+ </div>
+ <div>
+  <p class="kick" style="color:var(--sub)">先にお伝えしておくこと</p>
+  <h2>引き受けないこと</h2>
+  <ul class="check no"><li>製品の検査や認証</li><li>法令に適合していることの保証</li><li>工場の確認を経ない発行</li></ul>
+ </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+ <p class="kick">よくある質問</p>
+ <h2>申し込む前に、気になること。</h2>
+ <div class="faq">
+  <details><summary>パソコンが苦手でも、大丈夫ですか。</summary><p>大丈夫です。工場にお願いするのは、書類の写真を送ることと、できあがった内容を確かめることだけです。入力はこちらで行います。</p></details>
+  <details><summary>書類が全部そろっていません。</summary><p>あるものだけで始められます。足りない項目は、こちらからお聞きします。</p></details>
+  <details><summary>料金はいくらですか。</summary><p>料金は準備中です。お申し込みのあと、作業を始める前にご案内します。ご案内を見てから、やめることもできます。</p></details>
+  <details><summary>国内向けの服しかつくっていません。</summary><p>EUの決まりが対象にするのは、EUで売る服です。国内だけなら義務はありません。ただ、取引先から素材や産地の情報を求められたときに、同じ記録が使えます。</p></details>
+  <details><summary>送った書類が、そのまま外に出ることはありますか。</summary><p>ありません。外に出るのは、工場が確かめてOKを出した記録だけです。取引先だけに見せる項目と、だれでも見られる項目を分けて出します。</p></details>
+ </div>
+</div></section>
+
+<section class="apply" id="apply"><div class="wrap">
+ <div>
+  <p class="kick">お申し込み</p>
+  <h2><span class="ph">まず1品番、</span><br><span class="ph">ためして</span><span class="ph">みませんか。</span></h2>
+  <p>いちばんよくつくる品番を1つ、選んでください。手元の書類でどこまで記録にできるかを、実際にお見せします。</p>
+  <ol><li>下の3つを入れて、申し込む</li><li>こちらから、進め方と料金をご連絡</li><li>書類の写真を送って、スタート</li></ol>
+ </div>
+ <form id="form" novalidate>
+  <label for="co">工場・会社の名前</label><input id="co" autocomplete="organization" required>
+  <label for="nm">お名前</label><input id="nm" autocomplete="name" required>
+  <label for="tel">ご連絡先<span>電話番号かメールアドレス</span></label><input id="tel" required>
+  <button class="btn" type="submit">申し込む</button>
+  <p class="under" style="text-align:center">申し込みだけで、料金がかかることはありません。</p>
+  <p class="sent" id="sent" role="status" hidden></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">アパレル記録代行（仮称）　このページはサイトの案です。掲載している商品と会社は架空のものです。</div></footer>
+<div class="dock" id="dock"><a class="btn" href="#apply">まず1品番、申し込む</a></div>
+
+<script>
+// 申し込みフォーム: 案の段階なので送信しない
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();
+ const f=e.target,s=document.getElementById('sent'),bad=[...f.querySelectorAll('[required]')].find(i=>!i.value.trim());
+ s.hidden=false;
+ if(bad){s.textContent='「'+f.querySelector(`label[for=${bad.id}]`).firstChild.textContent+'」を入れてください。';bad.focus();return}
+ s.textContent='入力は確認できました。このページは案のため、送信はしていません。'});
+// スマホ下の申し込みボタンは、フォームが見えているあいだ隠す
+new IntersectionObserver(es=>document.getElementById('dock').classList.toggle('hide',es[0].isIntersecting)).observe(document.getElementById('apply'));
+</script>
+</body>
+</html>
