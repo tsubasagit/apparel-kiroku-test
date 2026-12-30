@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>アパレル記録代行（仮称） 書類の写真を送るだけ。あとは、こちらでやります。</title>
+<title>デジタル製品パスポートの準備は、写真を送るだけ。 アパレル記録代行（仮称）</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="取引先に出す素材や産地の記録を、工場に代わって整えます。工場がすることは、書類の写真を送ることと、内容を確かめることだけです。">
+<meta name="description" content="EUで準備が進む、服のデジタル製品パスポート。もとになる素材や産地の記録を、工場に代わって整えます。工場がすることは、書類の写真を送ることと、内容を確かめることだけです。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
@@ -36,10 +36,11 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 
 .hero{padding:76px 0 96px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px;align-items:center}
-.for{display:inline-block;background:var(--indigo);color:#fff;font-size:14px;font-weight:500;padding:4px 14px;letter-spacing:.1em;margin-bottom:26px}
-h1{font-size:clamp(26px,3.3vw,40px);line-height:1.6;margin:0 0 28px}
+.for{display:inline-block;background:var(--indigo);color:#fff;font-size:14px;font-weight:500;padding:4px 14px;letter-spacing:.1em;margin-bottom:22px}
+h1{font-size:clamp(25px,3.3vw,40px);line-height:1.6;margin:0 0 28px}
 h1 span,h2 span.ph{display:inline-block}
 h1 em{font-style:normal;background:linear-gradient(transparent 68%,rgba(178,58,46,.24) 68%)}
+.eu{font-weight:700;font-size:15px;letter-spacing:.16em;color:var(--red);margin:0 0 6px}
 .lead{font-size:18px;margin-bottom:34px;max-width:27em}
 
 /* 書類の写真が、記録になる */
@@ -61,6 +62,9 @@ h1 em{font-style:normal;background:linear-gradient(transparent 68%,rgba(178,58,4
 .tag dl div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:8px;border-top:1px solid var(--line);padding:6px 0}
 .tag dt{color:var(--sub)}.tag dd{margin:0}
 .bar{display:block;height:4px;background:var(--soft);margin-top:3px}.bar i{display:block;height:100%;background:var(--indigo)}
+.fig{margin:48px auto 0;max-width:720px}
+.fig img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.fig figcaption{font-size:14px;color:var(--sub);text-align:center;margin-top:10px}
 .fake{font-size:12px;color:var(--sub);text-align:center;margin:22px 0 0}
 
 section{padding:92px 0;border-top:1px solid var(--line);scroll-margin-top:66px}
@@ -135,6 +139,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 96px;font-size:13px;color
  .voices,.steps,.time,.two,.apply .wrap{grid-template-columns:minmax(0,1fr)}
  .time{gap:30px}.two{gap:36px}.apply .wrap{gap:32px}
  form{padding:28px 20px}
+ .fig{margin-left:-12px;margin-right:-12px}
  .dock{display:block;position:fixed;z-index:6;left:0;right:0;bottom:0;padding:10px 16px;background:rgba(244,240,231,.96);border-top:1px solid var(--line);transition:transform .25s}
  .dock.hide{transform:translateY(110%)}
  .dock .btn{display:block;text-align:center;padding:13px}
@@ -155,8 +160,9 @@ footer{border-top:1px solid var(--line);padding:40px 0 96px;font-size:13px;color
 <div class="hero"><div class="wrap">
  <div>
   <span class="for">縫製・生地の工場のみなさまへ</span>
-  <h1><span>書類の<em>写真を送るだけ</em>。</span><br><span>あとは、</span><span>こちらでやります。</span></h1>
-  <p class="lead">取引先に出す、素材や産地の記録。パソコンでの入力も、項目の確認も、工場に代わって私たちが整えます。</p>
+  <p class="eu">EUの新しい決まり</p>
+  <h1><span>デジタル製品パスポートの</span><br><span>準備は、</span><span><em>写真を送るだけ</em>。</span></h1>
+  <p class="lead">EUでは、服の素材や産地をデジタルで示す「デジタル製品パスポート」の準備が進んでいます。もとになる情報は、つくった工場に求められます。その記録づくりを、工場に代わって私たちが整えます。</p>
   <a class="btn" href="#apply">まず1品番、申し込む</a>
   <p class="under">入力は3つだけ。料金は、始める前にご案内します。</p>
  </div>
@@ -164,12 +170,24 @@ footer{border-top:1px solid var(--line);padding:40px 0 96px;font-size:13px;color
   <div class="vis" aria-label="書類の写真が、製品の記録になる見本">
    <div><p class="cap">いつもの書類を撮る</p><div class="shot"><div class="doc"><b>混率証明</b><span><i>綿</i><i>98%</i></span><span><i>ポリウレタン</i><i>2%</i></span><span><i>織布</i><i>広島県</i></span></div></div></div>
    <div class="arrow" aria-hidden="true">→</div>
-   <div><p class="cap">取引先に出せる記録に</p><div class="tag"><h3>ストレッチデニムパンツ</h3><small>品番 SM-2701</small>
+   <div><p class="cap">製品パスポートの記録に</p><div class="tag"><h3>ストレッチデニムパンツ</h3><small>品番 SM-2701</small>
     <dl><div><dt>綿</dt><dd>98%<span class="bar"><i style="width:98%"></i></span></dd></div><div><dt>ポリウレタン</dt><dd>2%<span class="bar"><i style="width:2%"></i></span></dd></div><div><dt>織布</dt><dd>広島県</dd></div><div><dt>縫製</dt><dd>岡山県</dd></div><div><dt>洗い方</dt><dd>30℃まで、弱い洗濯</dd></div></dl></div></div>
   </div>
   <p class="fake">見本です。商品と会社は架空のものです。</p>
  </div>
 </div></div>
+
+<section class="deep" id="dpp"><div class="wrap">
+ <p class="kick">デジタル製品パスポートとは</p>
+ <h2>服の素材や産地を、デジタルで示す決まりです。</h2>
+ <p class="intro">服についたQRコードなどから、何でできていて、どこでつくられたかを確かめられるようにする、EUの決まりです。義務を負うのはEUで服を売る会社ですが、もとになる情報は、つくった工場に求められます。求められてから集めると、間に合いません。（2026年12月30日時点）</p>
+ <ol class="time">
+  <li><b>2024年</b><strong>大もとの規則ができた</strong><p>製品パスポートのしくみが、EUの規則で決まりました。</p></li>
+  <li class="next"><b>2027年の終わりごろ</b><strong>服の細かいルールが決まる予定</strong><p>欧州委員会の目安です。変わる可能性があります。</p></li>
+  <li class="open"><b>その後</b><strong>義務が始まる日は、まだ未定</strong><p>ルールが決まってから、原則18か月以上の準備期間があります。</p></li>
+ </ol>
+ <p class="src">出典: <a href="https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en">欧州委員会 Textile apparel</a></p>
+</div></section>
 
 <section><div class="wrap">
  <p class="kick">こんなこと、ありませんか</p>
@@ -180,6 +198,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 96px;font-size:13px;color
   <li>EUの新しい決まりと聞いたけれど、何をすればいいか分からない。</li>
  </ul>
  <p class="answer">その作業、<span>工場がやらなくて大丈夫です。</span></p>
+ <figure class="fig"><img src="img/fig-before-after.svg" width="720" height="420" loading="lazy" alt="これまでは、項目を調べ、パソコンで入力し、間違いを自分で探していた。これからは、書類の写真を送り、聞かれたことに答え、内容を見てOKを出すだけになる。"><figcaption>図1　工場の作業は、こう変わります</figcaption></figure>
 </div></section>
 
 <section id="steps"><div class="wrap">
@@ -192,6 +211,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 96px;font-size:13px;color
   <li><h3>内容を見て、OKを出す</h3><p>整った記録を見て、合っていればOKを出します。工場のOKなしに、外へ出すことはありません。</p></li>
  </ol>
  <div class="ours"><b>こちらでやること</b><span>書類の読み取りと入力、数字の食い違いの確認、取引先に出せる形への仕上げ。</span></div>
+ <figure class="fig"><img src="img/fig-flow.svg" width="720" height="470" loading="lazy" alt="1 工場が書類の写真を送る。2 代行が足りないことだけ質問する。3 工場が答えて、できた記録にOKを出す。4 代行が整った記録を取引先へ届ける。"><figcaption>図2　だれが、何をするか</figcaption></figure>
 </div></section>
 
 <section><div class="wrap two">
@@ -206,19 +226,8 @@ footer{border-top:1px solid var(--line);padding:40px 0 96px;font-size:13px;color
   <li>洗濯表示の控え</li>
   <li>納品書</li>
  </ul>
-</div></section>
-
-<section class="deep"><div class="wrap">
- <p class="kick">なぜ、いまなのか</p>
- <h2>求められてから集めると、間に合いません。</h2>
- <p class="intro">EUでは、服の素材や産地をデジタルで示す「デジタル製品パスポート」という決まりの準備が進んでいます。義務を負うのはEUで服を売る会社ですが、そのもとになる情報は、つくった工場に求められます。（2026年12月30日時点）</p>
- <ol class="time">
-  <li><b>2024年</b><strong>大もとの規則ができた</strong><p>製品パスポートのしくみが、EUの規則で決まりました。</p></li>
-  <li class="next"><b>2027年の終わりごろ</b><strong>服の細かいルールが決まる予定</strong><p>欧州委員会の目安です。変わる可能性があります。</p></li>
-  <li class="open"><b>その後</b><strong>義務が始まる日は、まだ未定</strong><p>ルールが決まってから、原則18か月以上の準備期間があります。</p></li>
- </ol>
- <p class="src">出典: <a href="https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en">欧州委員会 Textile apparel</a></p>
-</div></section>
+</div>
+<div class="wrap"><figure class="fig"><img src="img/fig-mapping.svg" width="720" height="440" loading="lazy" alt="縫製仕様書は品番・品名と縫製した場所に、生地の混率証明は素材の割合と織った場所に、洗濯表示の控えは洗い方に、納品書はロットになる。"><figcaption>図3　いつもの書類が、記録のどこになるか</figcaption></figure></div></section>
 
 <section><div class="wrap two">
  <div>
